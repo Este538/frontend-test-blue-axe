@@ -1,0 +1,11 @@
+{
+    "entryPoints": [
+        "src/main.tsx"
+    ],
+    "out": "docs",
+    "includeVersion": true,
+    "exclude": [
+        "**/*.test.ts",
+        "node_modules"
+    ]
+}

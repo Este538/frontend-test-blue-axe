@@ -1,0 +1,116 @@
+<!DOCTYPE html><html class="default" lang="en" data-base="./"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>pokedex - v1.0.0</title><meta name="description" content="Documentation for pokedex"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/style.css"/><link rel="stylesheet" href="assets/highlight.css"/><script defer src="assets/main.js"></script><script async src="assets/icons.js" id="tsd-icons-script"></script><script async src="assets/search.js" id="tsd-search-script"></script><script async src="assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar"><div class="tsd-toolbar-contents container"><a href="index.html" class="title">pokedex - v1.0.0</a><div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/><ul role="listbox" id="tsd-search-results"></ul><div id="tsd-search-status" aria-live="polite" aria-atomic="true"><div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg></a></div></header><div class="container container-main"><div class="col-content"><div class="tsd-page-title"><h1>pokedex - v1.0.0</h1></div><div class="tsd-panel tsd-typography"><h1 id="esteban-alfonso-pacheco-serralta" class="tsd-anchor-link">Esteban Alfonso Pacheco Serralta<a href="#esteban-alfonso-pacheco-serralta" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<p>Aplicación Pokédex construida con <strong>React 18 + TypeScript + Vite + Redux Toolkit</strong>.<br>
+Muestra todos los Pokémon paginados desde el inicio, con búsqueda difusa por nombre, tipo y evolución.</p>
+<hr>
+<h2 id="requisitos-previos" class="tsd-anchor-link">Requisitos previos<a href="#requisitos-previos" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<table>
+<thead>
+<tr>
+<th>Herramienta</th>
+<th>Versión mínima</th>
+<th>Verificar con</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Node.js</strong></td>
+<td>18 o superior</td>
+<td><code>node -v</code></td>
+</tr>
+<tr>
+<td><strong>npm</strong></td>
+<td>9 o superior</td>
+<td><code>npm -v</code></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Descarga Node.js en: <a href="https://nodejs.org">https://nodejs.org</a> (versión LTS recomendada)</p>
+</blockquote>
+<hr>
+<h2 id="instalación-paso-a-paso" class="tsd-anchor-link">Instalación paso a paso<a href="#instalación-paso-a-paso" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<h3 id="1-descomprime-el-proyecto" class="tsd-anchor-link">1. Descomprime el proyecto<a href="#1-descomprime-el-proyecto" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>Extrae el contenido del ZIP en una carpeta de tu elección, por ejemplo:</p>
+<ul>
+<li>Windows: <code>C:\proyectos\pokedex</code></li>
+<li>macOS/Linux: <code>~/proyectos/pokedex</code></li>
+</ul>
+<h3 id="2-abre-la-terminal-en-esa-carpeta" class="tsd-anchor-link">2. Abre la terminal en esa carpeta<a href="#2-abre-la-terminal-en-esa-carpeta" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p><strong>Windows:</strong> Abre el Explorador, navega a la carpeta <code>pokedex</code>, haz clic en la barra de direcciones, escribe <code>cmd</code> y presiona Enter.</p>
+<p><strong>macOS:</strong> Abre Terminal, escribe <code>cd </code> y arrastra la carpeta al terminal.</p>
+<p><strong>Linux:</strong></p>
+<pre><code class="bash"><span class="hl-0">cd</span><span class="hl-1"> </span><span class="hl-2">~/proyectos/pokedex</span>
+</code><button type="button">Copy</button></pre>
+
+<h3 id="3-instala-las-dependencias" class="tsd-anchor-link">3. Instala las dependencias<a href="#3-instala-las-dependencias" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">install</span>
+</code><button type="button">Copy</button></pre>
+
+<h3 id="4-inicia-el-servidor-de-desarrollo" class="tsd-anchor-link">4. Inicia el servidor de desarrollo<a href="#4-inicia-el-servidor-de-desarrollo" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">run</span><span class="hl-1"> </span><span class="hl-2">dev</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Verás:</p>
+<pre><code><span class="hl-1">  ➜  </span><span class="hl-3">Local</span><span class="hl-1">:   </span><span class="hl-3">http</span><span class="hl-1">:</span><span class="hl-4">//localhost:5173/</span><br/><span class="hl-1">  </span><span class="hl-5">En</span><span class="hl-1"> </span><span class="hl-5">caso</span><span class="hl-1"> </span><span class="hl-5">de</span><span class="hl-1"> </span><span class="hl-5">estar</span><span class="hl-1"> </span><span class="hl-5">ocupado</span><span class="hl-1"> </span><span class="hl-5">el</span><span class="hl-1"> </span><span class="hl-5">puerto</span><span class="hl-1">, </span><span class="hl-5">pasa</span><span class="hl-1"> </span><span class="hl-5">al</span><span class="hl-1"> </span><span class="hl-0">siguiente</span><span class="hl-1"> (</span><span class="hl-6">5174</span><span class="hl-1">)</span>
+</code><button>Copy</button></pre>
+
+<h3 id="5-abre-la-aplicación" class="tsd-anchor-link">5. Abre la aplicación<a href="#5-abre-la-aplicación" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>Ve a tu navegador y visita: <strong><a href="http://localhost:5173">http://localhost:5173</a></strong></p>
+<hr>
+<h2 id="📜-scripts-disponibles" class="tsd-anchor-link">📜 Scripts disponibles<a href="#📜-scripts-disponibles" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>npm run dev</code></td>
+<td>Servidor de desarrollo con hot-reload</td>
+</tr>
+<tr>
+<td><code>npm run build</code></td>
+<td>Compilar para producción en <code>/dist</code></td>
+</tr>
+<tr>
+<td><code>npm run preview</code></td>
+<td>Previsualizar el build de producción</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="✨-funcionalidades" class="tsd-anchor-link">✨ Funcionalidades<a href="#✨-funcionalidades" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<ul>
+<li><strong>Listado inicial</strong>: al abrir la app se muestran todos los Pokémon paginados de 6 en 6</li>
+<li><strong>Búsqueda difusa</strong>: tolera hasta 2 errores tipográficos usando distancia Levenshtein</li>
+<li><strong>Resultados ampliados</strong>: la búsqueda devuelve también Pokémon del mismo tipo y evoluciones</li>
+<li><strong>Botón &quot;Ver todos&quot;</strong>: aparece al buscar y regresa al listado completo inicial</li>
+<li><strong>Paginación completa</strong>: botones ◂ ▸ + campo numérico con Enter + modal si la página no existe</li>
+<li><strong>Diseño responsivo</strong>: 2 columnas en móvil, hasta 4+ en escritorio</li>
+<li><strong>Código en español</strong>: variables, funciones, tipos y comentarios en español</li>
+</ul>
+<hr>
+<h2 id="⚙️-convenciones-del-código" class="tsd-anchor-link">⚙️ Convenciones del código<a href="#⚙️-convenciones-del-código" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<ul>
+<li><strong>Arrow functions exclusivamente</strong> — cero usos de <code>function</code></li>
+<li><strong>Nombres en español</strong> — <code>establecerPagina</code>, <code>alCambiarTermino</code>, <code>irAlInicio</code>, etc.</li>
+<li><strong>CSS Modules</strong> — estilos encapsulados por componente, sin colisiones</li>
+<li><strong>Un componente por carpeta</strong> — con <code>index.ts</code> barrel para imports limpios, no pasar valores espagueti</li>
+<li><strong>Hooks personalizados</strong> — <code>useBuscador</code>, <code>usePaginacion</code> separan la lógica de la vista</li>
+<li><strong>Principios SOLID</strong> — cada módulo tiene una única responsabilidad</li>
+<li><strong>Exclusión del uso del tipo Var para evitar problemas de seguridad</strong> - Uso de let y const como buena práctica</li>
+<li><strong>Colocar el código dentro de carpeta src y dist</strong> - siguiendo convenciones para apps, web, así como la creación de una carpeta dist siguiendo las buenas prácticas, dado que varios sitios para desplegar sitios web, tienen por defecto la configuración de usar la carpeta dist</li>
+</ul>
+<hr>
+<h2 id="❓-solución-de-problemas" class="tsd-anchor-link">❓ Solución de problemas<a href="#❓-solución-de-problemas" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p><strong><code>node: command not found</code></strong>
+→ Node.js no está instalado. Ve a <a href="https://nodejs.org">https://nodejs.org</a></p>
+<p><strong><code>npm install</code> falla con errores de red</strong>
+→ Verifica tu conexión. Si hay proxy corporativo: <code>npm config set proxy http://proxy:puerto</code></p>
+<p><strong>El puerto 5173 está ocupado</strong>
+→ Vite usa automáticamente el siguiente puerto disponible. Revisa la terminal.</p>
+<p><strong>Las imágenes tardan en cargar</strong>
+→ La PokéAPI puede estar lenta. Es normal; las imágenes se cargan de forma lazy. Aún así carga en menos de un segundo.</p>
+</div></div><div class="col-sidebar"><div class="page-menu"><div class="tsd-navigation settings"><details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg><h3>Settings</h3></summary><div class="tsd-accordion-details"><div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span><ul id="tsd-filter-options"><li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-protected" name="protected"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Protected</span></label></li><li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li><li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-external" name="external"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>External</span></label></li></ul></div><div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div><details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg><h3>On This Page</h3></summary><div class="tsd-accordion-details"><a href="#esteban-alfonso-pacheco-serralta"><span>Esteban <wbr/>Alfonso <wbr/>Pacheco <wbr/>Serralta</span></a><ul><li><a href="#requisitos-previos"><span>Requisitos previos</span></a></li><li><a href="#instalación-paso-a-paso"><span>Instalación paso a paso</span></a></li><li><ul><li><a href="#1-descomprime-el-proyecto"><span>1. <wbr/>Descomprime el proyecto</span></a></li><li><a href="#2-abre-la-terminal-en-esa-carpeta"><span>2. <wbr/>Abre la terminal en esa carpeta</span></a></li><li><a href="#3-instala-las-dependencias"><span>3. <wbr/>Instala las dependencias</span></a></li><li><a href="#4-inicia-el-servidor-de-desarrollo"><span>4. <wbr/>Inicia el servidor de desarrollo</span></a></li><li><a href="#5-abre-la-aplicación"><span>5. <wbr/>Abre la aplicación</span></a></li></ul></li><li><a href="#📜-scripts-disponibles"><span>📜 <wbr/>Scripts disponibles</span></a></li><li><a href="#✨-funcionalidades"><span>✨ <wbr/>Funcionalidades</span></a></li><li><a href="#⚙️-convenciones-del-código"><span>⚙️ <wbr/>Convenciones del código</span></a></li><li><a href="#❓-solución-de-problemas"><span>❓ <wbr/>Solución de problemas</span></a></li></ul></div></details></div><div class="site-menu"><nav class="tsd-navigation"><a href="modules.html">pokedex - v1.0.0</a><ul class="tsd-small-nested-navigation" id="tsd-nav-container"><li>Loading...</li></ul></nav></div></div></div><footer><p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer><div class="overlay"></div></body></html>
