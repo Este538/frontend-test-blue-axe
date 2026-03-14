@@ -1,0 +1,81 @@
+/*
+  Estilos globales de la aplicación.
+
+  Define variables CSS para el tema (colores, fuentes, radios) y aplica
+  estilos base a elementos como body, botones e imágenes.
+*/
+
+:root {
+  --fondo: #0a0a14;
+  --superficie: #1a1a2e;
+  --borde: #2a2a4e;
+
+  --rojo: #ff6b35;
+  --azul: #4a90e2;
+  --amarillo: #ffd700;
+
+  --brillo-rojo: rgba(255, 107, 53, 0.3);
+  --brillo-azul: rgba(74, 144, 226, 0.3);
+  --brillo-amarillo: rgba(255, 215, 0, 0.3);
+
+  --texto-primario: #f0f0f8;
+  --texto-atenuado: #8888aa;
+
+  --fuente-pixel: 'Press Start 2P', monospace;
+  --fuente-cuerpo: 'Inter', sans-serif;
+
+  --radio-sm: 8px;
+  --radio-md: 16px;
+  --radio-lg: 24px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fuente-cuerpo);
+  background-color: var(--fondo);
+  color: var(--texto-primario);
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(circle at 25% 25%, var(--brillo-azul) 0%, transparent 40%),
+    radial-gradient(circle at 75% 75%, var(--brillo-rojo) 0%, transparent 40%),
+    linear-gradient(135deg, var(--fondo) 0%, #0f0f1a 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--fondo);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--azul), var(--rojo));
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--amarillo), var(--azul));
+}

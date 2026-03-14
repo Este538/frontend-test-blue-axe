@@ -1,0 +1,122 @@
+.navegacion {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.botonFlecha {
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 2px solid var(--borde);
+  border-radius: var(--radio-sm);
+  background: var(--superficie);
+  color: var(--texto-primario);
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+}
+
+.botonFlecha:hover:not(:disabled) {
+  background: var(--azul);
+  border-color: var(--azul);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.navegacion:hover .botonFlecha:not(:disabled),
+.navegacion:hover .botonIr {
+  animation: pulsar 1s infinite;
+}
+
+@keyframes pulsar {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.infoPagina {
+  display: flex;
+  align-items: baseline;
+  gap: 0.2rem;
+  min-width: 3.5rem;
+  justify-content: center;
+}
+
+.paginaActual {
+  font-family: var(--fuente-pixel);
+  font-size: 0.8rem;
+  color: var(--amarillo);
+}
+
+.separador {
+  color: var(--texto-atenuado);
+  font-size: 0.7rem;
+}
+
+.totalPaginas {
+  font-family: var(--fuente-pixel);
+  font-size: 0.7rem;
+  color: var(--texto-atenuado);
+}
+
+.salto {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: 0.4rem;
+}
+
+.inputPagina {
+  width: 4.2rem;
+  height: 2.1rem;
+  padding: 0 0.5rem;
+  background: var(--superficie);
+  border: 2px solid var(--borde);
+  border-radius: var(--radio-sm);
+  color: var(--texto-primario);
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.85rem;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.inputPagina:focus {
+  border-color: var(--azul);
+}
+
+.inputPagina::placeholder {
+  color: var(--texto-atenuado);
+  font-size: 0.7rem;
+}
+
+.botonIr {
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 2px solid var(--azul);
+  border-radius: var(--radio-sm);
+  background: transparent;
+  color: var(--azul);
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s;
+}
+
+.botonIr:hover {
+  background: var(--azul);
+  color: #fff;
+}

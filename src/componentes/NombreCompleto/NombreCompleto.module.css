@@ -1,0 +1,27 @@
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--rojo);
+  border-radius: var(--radio-sm);
+  background: var(--superficie);
+  box-shadow: 0 0 12px var(--brillo-rojo);
+  max-width: fit-content;
+}
+
+.etiqueta {
+  font-family: var(--fuente-pixel);
+  font-size: 0.45rem;
+  color: var(--rojo);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.nombre {
+  font-family: var(--fuente-cuerpo);
+  font-size: clamp(0.75rem, 2vw, 0.9rem);
+  font-weight: 700;
+  color: var(--amarillo);
+  white-space: nowrap;
+  text-shadow: 0 0 8px var(--brillo-amarillo);
+}

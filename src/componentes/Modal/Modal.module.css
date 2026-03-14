@@ -1,0 +1,65 @@
+.fondo {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: aparecer 0.15s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.caja {
+  background: var(--superficie);
+  border: 2px solid var(--rojo);
+  border-radius: var(--radio-md);
+  padding: 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 320px;
+  width: 90%;
+  box-shadow: 0 0 40px var(--brillo-rojo), 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: saltar 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes saltar {
+  from { transform: scale(0.7); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+.icono {
+  font-size: 2.2rem;
+  color: var(--amarillo);
+}
+
+.mensaje {
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.9rem;
+  color: var(--texto-primario);
+  text-align: center;
+  margin: 0;
+}
+
+.boton {
+  padding: 0.45rem 1.6rem;
+  background: var(--rojo);
+  color: #fff;
+  border: none;
+  border-radius: var(--radio-sm);
+  font-family: var(--fuente-pixel);
+  font-size: 0.6rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.boton:hover {
+  background: #ff2244;
+}
